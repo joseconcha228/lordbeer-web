@@ -1,0 +1,10 @@
+{
+  "name": "lordbeer-web",
+  "compatibility_date": "2026-12-20",
+  "preview_urls": true,
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "previews": {}
+}

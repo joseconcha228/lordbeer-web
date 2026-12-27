@@ -1,0 +1,12 @@
+{
+  "name": "lordbeer-web",
+  "private": true,
+  "description": "Sitio estático de LORD BEER para Cloudflare Workers.",
+  "scripts": {
+    "preview": "wrangler preview",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
