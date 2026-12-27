@@ -16,7 +16,7 @@ Abre [http://localhost:8080](http://localhost:8080).
 
 El repositorio se sirve desde la raíz (`index.html`, `assets/`, `css/`, `js/`).
 
-Cloudflare Workers usa `wrangler.jsonc` para publicar esos archivos estáticos. El Worker se llama `lordbeer-web` y atiende `lordbeer.cl`.
+Cloudflare Workers usa `wrangler.jsonc` para publicar esos archivos estáticos. El Worker se llama `lordbeer-web` y atiende `lordbeer.cl`. Los builds de pull request usan `npx wrangler preview`, por eso la configuración incluye un bloque `previews`.
 
 También puede publicarse en GitHub Pages desde `main` / `/ (root)`. El archivo `CNAME` apunta a `lordbeer.cl`.
 

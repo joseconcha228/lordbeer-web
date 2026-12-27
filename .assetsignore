@@ -6,4 +6,7 @@ node_modules
 node_modules/**
 wrangler.jsonc
 .assetsignore
+.gitignore
 README.md
+package.json
+package-lock.json
