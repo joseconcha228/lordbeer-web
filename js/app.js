@@ -160,7 +160,7 @@
       const hidden = state.filter !== "todas" && product.category !== state.filter;
       return `
         <article class="card${hidden ? " hidden" : ""}" data-category="${product.category}" data-id="${product.id}">
-          <div class="card-media">
+          <div class="card-media card-media--${product.id}">
             <img src="assets/bottles/${product.id}.jpg" alt="Botella LORD BEER ${product.name} ${product.style} 330 cc" width="170" height="480" loading="lazy">
           </div>
           <div class="card-body">
