@@ -2,7 +2,7 @@
 
 Sitio oficial de **LORD BEER**, cerveza artesanal de Penco–Lirquén, Chile. Desde 2022.
 
-Sitio estático listo para GitHub Pages: HTML, CSS y JavaScript sin paso de build.
+Sitio estático: HTML, CSS y JavaScript sin paso de build. El dominio `lordbeer.cl` se publica desde este repositorio con Cloudflare Workers.
 
 ## Vista local
 
@@ -14,14 +14,11 @@ Abre [http://localhost:8080](http://localhost:8080).
 
 ## Publicación
 
-El repositorio se sirve desde la raíz (`index.html`, `assets/`, `css/`, `js/`). El archivo `CNAME` apunta a `lordbeer.cl`.
+El repositorio se sirve desde la raíz (`index.html`, `assets/`, `css/`, `js/`).
 
-En GitHub Pages:
+Cloudflare Workers usa `wrangler.jsonc` para publicar esos archivos estáticos. El Worker se llama `lordbeer-web` y atiende `lordbeer.cl`.
 
-1. Settings → Pages
-2. Source: Deploy from a branch
-3. Branch: `main` / `/ (root)`
-4. Custom domain: `lordbeer.cl`
+También puede publicarse en GitHub Pages desde `main` / `/ (root)`. El archivo `CNAME` apunta a `lordbeer.cl`.
 
 ## Pedidos
 
